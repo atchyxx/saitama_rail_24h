@@ -1,0 +1,248 @@
+{
+ "pref": "埼玉県",
+ "title": "埼玉の電車 24時間",
+ "short": "埼玉の電車24時間",
+ "app": "SaitamaRail24h",
+ "EX": 1.8,
+ "use": [
+  "JR-East.Utsunomiya",
+  "JR-East.Takasaki",
+  "JR-East.KeihinTohokuNegishi",
+  "JR-East.SaikyoKawagoe",
+  "JR-East.ShonanShinjuku",
+  "JR-East.Musashino",
+  "JR-East.MusashinoOmiyaBranch",
+  "JR-East.MusashinoNishiUrawaBranch",
+  "JR-East.Kawagoe",
+  "JR-East.Hachiko",
+  "Tobu.TobuSkytree",
+  "Tobu.Isesaki",
+  "Tobu.Nikko",
+  "Tobu.JRTobuConnection",
+  "Tobu.TobuUrbanPark",
+  "Tobu.Tojo",
+  "Tobu.Ogose",
+  "Seibu.Ikebukuro",
+  "Seibu.SeibuChichibu",
+  "Seibu.SeibuChichibuBranch",
+  "Seibu.Sayama",
+  "Seibu.Shinjuku",
+  "Seibu.Yamaguchi",
+  "TokyoMetro.Hibiya",
+  "TokyoMetro.Yurakucho",
+  "TokyoMetro.Fukutoshin",
+  "SaitamaRailway.SaitamaRailway",
+  "MIR.TsukubaExpress",
+  "Chichibu.Chichibu",
+  "SaitamaTransit.NewShuttle"
+ ],
+ "colors": {
+  "JR-East.Kawagoe": "#9fd8c8",
+  "JR-East.Takasaki": "#ff7a45",
+  "Tobu.Tojo": "#5b7bff",
+  "Tobu.Ogose": "#9db0ff",
+  "Seibu.SeibuChichibu": "#ff9d5c",
+  "Seibu.SeibuChichibuBranch": "#ff9d5c",
+  "Seibu.Sayama": "#ffb98a",
+  "MIR.TsukubaExpress": "#a08bff",
+  "Chichibu.Chichibu": "#4fa0ff",
+  "Tobu.Nikko": "#35d9c8",
+  "Tobu.JRTobuConnection": "#35d9c8"
+ },
+ "rivers": {
+  "荒川": 0.12,
+  "利根川": 0.14,
+  "江戸川": 0.1,
+  "入間川": 0.07,
+  "高麗川": 0.04,
+  "越辺川": 0.04,
+  "元荒川": 0.04,
+  "中川": 0.05,
+  "綾瀬川": 0.04,
+  "都幾川": 0.03
+ },
+ "marks": [
+  [
+   "武甲山 1,304m",
+   139.0975,
+   35.9517,
+   0.3
+  ],
+  [
+   "両神山 1,723m",
+   138.8414,
+   36.0233,
+   0.3
+  ],
+  [
+   "狭山湖",
+   139.4,
+   35.78,
+   0.2
+  ],
+  [
+   "長瀞",
+   139.11,
+   36.095,
+   0.2
+  ],
+  [
+   "さいたまスーパーアリーナ",
+   139.6308,
+   35.8949,
+   0.7
+  ],
+  [
+   "川越 時の鐘",
+   139.4834,
+   35.9234,
+   1.0
+  ]
+ ],
+ "views": [
+  [
+   "omiya",
+   "大宮・浦和",
+   139.63,
+   35.89,
+   10,
+   42,
+   0
+  ],
+  [
+   "kawagoe",
+   "川越・所沢",
+   139.45,
+   35.87,
+   12,
+   42,
+   -10
+  ],
+  [
+   "east",
+   "越谷・春日部",
+   139.76,
+   35.95,
+   13,
+   42,
+   15
+  ],
+  [
+   "chichibu",
+   "秩父・長瀞",
+   139.1,
+   36.03,
+   15,
+   36,
+   -10
+  ]
+ ],
+ "say": [
+  "車庫のある駅から、始発が動きだす",
+  "始発から、都心へ向かう列車が増えていく",
+  "朝。都心への通勤列車でいちばんにぎわう",
+  "日中。都心と、川越や秩父を結ぶ"
+ ],
+ "shinkansen": [
+  "tohoku",
+  "joetsu"
+ ],
+ "desc": "埼玉県を走る列車を、平日・土休日の時刻表で早送りする3D地図",
+ "key": "saitama",
+ "cruise": {
+  "JR-West": [
+   92,
+   1.1
+  ],
+  "OsakaMetro": [
+   56,
+   0.7
+  ],
+  "KyotoCity": [
+   58,
+   0.7
+  ],
+  "Hankyu": [
+   82,
+   1.0
+  ],
+  "Hanshin": [
+   75,
+   0.9
+  ],
+  "Keihan": [
+   78,
+   0.95
+  ],
+  "Kintetsu": [
+   80,
+   1.0
+  ],
+  "Nankai": [
+   78,
+   1.0
+  ],
+  "Other": [
+   45,
+   0.7
+  ]
+ },
+ "ops": {
+  "JR-East": "JR東日本",
+  "JR-West": "JR西日本",
+  "Tobu": "東武鉄道",
+  "Seibu": "西武鉄道",
+  "TokyoMetro": "東京メトロ",
+  "MIR": "第三セクター・私鉄",
+  "KantoRailway": "第三セクター・私鉄",
+  "KashimaRinkai": "第三セクター・私鉄",
+  "Hitachinaka": "第三セクター・私鉄",
+  "Moka": "第三セクター・私鉄",
+  "Jomo": "第三セクター・私鉄",
+  "Joshin": "第三セクター・私鉄",
+  "WataraseKeikoku": "第三セクター・私鉄",
+  "SaitamaRailway": "第三セクター・私鉄",
+  "Chichibu": "第三セクター・私鉄",
+  "SaitamaTransit": "第三セクター・私鉄",
+  "Kintetsu": "近畿日本鉄道",
+  "Keihan": "京阪電気鉄道",
+  "Hankyu": "阪急電鉄",
+  "Hanshin": "阪神電気鉄道",
+  "Nankai": "南海電気鉄道",
+  "OsakaMetro": "Osaka Metro・北大阪急行",
+  "KyotoCity": "京都市営地下鉄",
+  "Other": "その他の私鉄・モノレール"
+ },
+ "names": {
+  "JR-East.Utsunomiya": "JR宇都宮線",
+  "JR-East.Takasaki": "JR高崎線",
+  "JR-East.KeihinTohokuNegishi": "JR京浜東北線",
+  "JR-East.SaikyoKawagoe": "JR埼京線・川越線",
+  "JR-East.ShonanShinjuku": "JR湘南新宿ライン",
+  "JR-East.Musashino": "JR武蔵野線",
+  "JR-East.MusashinoOmiyaBranch": "JR武蔵野線（大宮）",
+  "JR-East.MusashinoNishiUrawaBranch": "JR武蔵野線（西浦和）",
+  "JR-East.Kawagoe": "JR川越線",
+  "JR-East.Hachiko": "JR八高線",
+  "Tobu.TobuSkytree": "東武スカイツリーライン",
+  "Tobu.Isesaki": "東武伊勢崎線",
+  "Tobu.Nikko": "東武日光線",
+  "Tobu.JRTobuConnection": "東武日光線",
+  "Tobu.TobuUrbanPark": "東武アーバンパークライン",
+  "Tobu.Tojo": "東武東上線",
+  "Tobu.Ogose": "東武越生線",
+  "Seibu.Ikebukuro": "西武池袋線",
+  "Seibu.SeibuChichibu": "西武秩父線",
+  "Seibu.SeibuChichibuBranch": "西武秩父線（連絡）",
+  "Seibu.Sayama": "西武狭山線",
+  "Seibu.Shinjuku": "西武新宿線",
+  "Seibu.Yamaguchi": "西武山口線",
+  "TokyoMetro.Hibiya": "東京メトロ日比谷線",
+  "TokyoMetro.Yurakucho": "東京メトロ有楽町線",
+  "TokyoMetro.Fukutoshin": "東京メトロ副都心線",
+  "SaitamaRailway.SaitamaRailway": "埼玉高速鉄道",
+  "MIR.TsukubaExpress": "つくばエクスプレス",
+  "Chichibu.Chichibu": "秩父鉄道",
+  "SaitamaTransit.NewShuttle": "ニューシャトル"
+ }
+}
